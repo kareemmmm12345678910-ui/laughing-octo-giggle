@@ -2,8 +2,8 @@ import telebot
 import yt_dlp
 import os
 
-# استبدل 'YOUR_BOT_TOKEN' بالتوكن الذي حصلت عليه من BotFather
-API_TOKEN = 'YOUR_BOT_TOKEN'
+# استبدل '' بالتوكن الذي حصلت عليه من BotFather
+API_TOKEN = '9268388593'
 bot = telebot.TeleBot(API_TOKEN)
 
 # إنشاء مجلد لحفظ الفيديوهات مؤقتاً إذا لم يكن موجوداً
